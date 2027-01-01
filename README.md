@@ -5,7 +5,7 @@ Aspiring **Cloud / DevOps Engineer** and full-stack developer from Pakistan. I b
 ## 🔭 What I'm working on
 
 - **FreeToolPDF.com** — a free online tools platform with 93 browser-side PDF, image, SEO and calculator tools (no uploads, everything runs locally in the browser)
-- Full-stack e-commerce and bookstore applications (React + Node.js/Express + MongoDB)
+- Full-stack bookstore application (React + Node.js/Express + MongoDB)
 - Browser games and interactive 3D projects
 
 ## 🛠️ Skills
